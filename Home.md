@@ -1,6 +1,7 @@
 Willkommen im Powerdev-Wiki!
 
 Unsere Plugins:
+
 - PowerRewards
 - PowerGenerators
 - PowerTeleporter
